@@ -50,3 +50,7 @@ li { margin: 4px 0; }
 .short { border-left: 4px solid var(--wood); padding: 2px 0 2px 16px; }
 footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 28px; }
 footer a { color: var(--muted); }
+
+/* the open-source licences page: the notices word for word, laid out as their authors wrote them (on a phone the
+   block slides sideways by itself; the page doesn't) */
+pre.licences { font: 12px/1.5 ui-monospace, Menlo, Consolas, monospace; white-space: pre; overflow-x: auto; color: var(--muted); margin: 12px 0 0; padding-bottom: 8px; }
